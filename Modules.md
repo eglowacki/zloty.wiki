@@ -56,7 +56,7 @@ Property Sheet: `yaget.nlohmannj_ason.props`
 
 From: [web site]()
 
-Version in Use: `1.11.0'
+Version in Use: `1.11.0`
 
 Property Sheet: `yaget.flatbuffers.props`
 
