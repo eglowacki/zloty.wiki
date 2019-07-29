@@ -61,7 +61,8 @@ Version in Use: `1.11.0`
 Property Sheet: `yaget.flatbuffers.props`
 
 ## Build Steps
-* `cmake . -G"Visual Studio 15 2017 Win64"`
+* `cd` to builds
+* Execute `cmake . -G"Visual Studio 15 2017 Win64"`
 
 ***
 # UnitTest++
