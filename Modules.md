@@ -33,7 +33,7 @@ Property Sheet: `yaget.DXTK.props`
 
 From: [Bullet web site](https://github.com/bulletphysics/bullet3)
 
-Version in Use: `2.8.4`
+Version in Use: `2.83.7`
 
 Property Sheet: `yaget.Bullet.props`
 
