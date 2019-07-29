@@ -2,7 +2,8 @@
 
 From: [assimp web page](http://www.assimp.org/)
 
-Version in Use: 3.3.1
+Version in Use: `3.3.1`
+
 Property Sheet: `yaget.assimp.props`
 
 ## Build Steps
