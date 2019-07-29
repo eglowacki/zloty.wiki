@@ -73,5 +73,7 @@ Version in Use: `2.0.0`
 Property Sheet: `yaget.UnitTest++.props`
 
 ## Build Steps
-* `cmake . -G"Visual Studio 15 2017 Win64"`
+* `cd` to builds
+* Execute `cmake .. -G"Visual Studio 15 2017 Win64"`
+
 
