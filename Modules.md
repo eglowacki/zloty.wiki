@@ -1,3 +1,4 @@
+***
 # Assimp
 
 From: [assimp web page](http://www.assimp.org/)
@@ -12,3 +13,29 @@ Property Sheet: `yaget.assimp.props`
 * To rebuild cmake files, execute `del CMakeCache.txt`.
 * If no zlib then: `cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 15 2017 Win64"`
 * When opening solution disable `gtest` and `unit` builds in Configuration Manager.
+
+***
+
+# DirectXTK
+
+From: [DirectXTK web site](https://github.com/Microsoft/DirectXTK)
+
+Version in Use: `July 18, 2016`
+
+Property Sheet: `yaget.DXTK.props`
+
+## Build Steps
+* Build DirectXTK_Desktop_2015_DXSDK.sln
+
+***
+
+# Bullet
+
+From: [Bullet web site](https://github.com/bulletphysics/bullet3)
+
+Version in Use: `2.8.4`
+
+Property Sheet: `yaget.Bullet.props`
+
+## Build Steps
+* Build build3/vs2010/0_Bullet3Solution.sln
