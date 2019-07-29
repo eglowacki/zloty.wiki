@@ -9,7 +9,7 @@ Property Sheet: `yaget.assimp.props`
 
 ## Build Steps
 * `cd` to assimp folder.
-* To use default compiler just execute `cmake .` otherwise specify compiler option `cmake -G"Visual Studio 15 2017 Win64"`
+* To use default compiler just execute `cmake .` otherwise specify compiler option `cmake . -G"Visual Studio 15 2017 Win64"`
 * To rebuild cmake files, execute `del CMakeCache.txt`.
 * If no zlib then: `cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 15 2017 Win64"`
 * When opening solution disable `gtest` and `unit` builds in Configuration Manager.
@@ -61,4 +61,4 @@ Version in Use: `1.11.0'
 Property Sheet: `yaget.flatbuffers.props`
 
 ## Build Steps
-* `cmake -G"Visual Studio 15 2017 Win64"`
+* `cmake . -G"Visual Studio 15 2017 Win64"`
