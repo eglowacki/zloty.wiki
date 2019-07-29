@@ -2,3 +2,4 @@
 
 
 * [Modules](Modules)
+* [Compiler Notes](Compiler Notes)
