@@ -51,3 +51,14 @@ Property Sheet: `yaget.nlohmannj_ason.props`
 ## Build Steps
 * Includes only library
 
+***
+# flatbuffers
+
+From: [web site]()
+
+Version in Use: `1.11.0'
+
+Property Sheet: `yaget.flatbuffers.props`
+
+## Build Steps
+* `cmake -G"Visual Studio 15 2017 Win64"`
