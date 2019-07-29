@@ -39,3 +39,15 @@ Property Sheet: `yaget.Bullet.props`
 
 ## Build Steps
 * Build build3/vs2010/0_Bullet3Solution.sln
+***
+# nlohmann Json
+
+From: [nlohmann Json web site](https://github.com/nlohmann/json/releases)
+
+Version in Use: `3.6.1`
+
+Property Sheet: `yaget.nlohmannj_ason.props`
+
+## Build Steps
+* Includes only library
+
