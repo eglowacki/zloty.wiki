@@ -3,6 +3,7 @@
 
 `cmake . -G"Visual Studio 16 2019"`
 
+Recommended to create `build` or `builds` folder, `cd` there and then execute: `cmake .. -G"Visual Studio 15 2017 Win64"`
 ***
 
 **Building for: Visual Studio 15 2017 Win64:**
