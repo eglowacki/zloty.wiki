@@ -54,7 +54,7 @@ Property Sheet: `yaget.nlohmannj_ason.props`
 ***
 # flatbuffers
 
-From: [web site](https://github.com/google/flatbuffers)
+From: [flatbuffers web site](https://github.com/google/flatbuffers)
 
 Version in Use: `1.11.0`
 
@@ -66,7 +66,7 @@ Property Sheet: `yaget.flatbuffers.props`
 ***
 # UnitTest++
 
-From: [web site UnitTest++](https://github.com/unittest-cpp/unittest-cpp/wiki)
+From: [UnitTest++ web site](https://github.com/unittest-cpp/unittest-cpp/wiki)
 
 Version in Use: `2.0.0`
 
