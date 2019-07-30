@@ -1,3 +1,13 @@
+## General Note:
+`cmake . -G"Visual Studio 15 2017 Win64"`
+
+`cmake .. -G"Visual Studio 15 2017 Win64"`
+
+`cmake . -G"Visual Studio 16 2019"`
+
+`cmake .. -G"Visual Studio 16 2019"`
+
+
 ***
 # Assimp
 
@@ -8,8 +18,10 @@ Version in Use: `3.3.1`
 Property Sheet: `yaget.assimp.props`
 
 ## Build Steps
-* `cd` to builds
-* Execute `cmake .. -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 15 2017 Win64"`
+* `cd` to assimp folder.
+* To use default compiler just execute `cmake .` otherwise specify compiler option `cmake . -G"Visual Studio 15 2017 Win64"`
+* To rebuild cmake files, execute `del CMakeCache.txt`.
+* If no zlib then: `cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 15 2017 Win64"`
 * When opening solution disable `gtest` and `unit` builds in Configuration Manager.
 
 ***
@@ -31,7 +43,7 @@ Property Sheet: `yaget.DXTK.props`
 
 From: [Bullet web site](https://github.com/bulletphysics/bullet3)
 
-Version in Use: `2.83.7`
+Version in Use: `2.8.4`
 
 Property Sheet: `yaget.Bullet.props`
 
@@ -59,8 +71,7 @@ Version in Use: `1.11.0`
 Property Sheet: `yaget.flatbuffers.props`
 
 ## Build Steps
-* `cd` to builds
-* Execute `cmake .. -G"Visual Studio 15 2017 Win64"`
+* `cmake . -G"Visual Studio 15 2017 Win64"`
 
 ***
 # UnitTest++
@@ -72,7 +83,5 @@ Version in Use: `2.0.0`
 Property Sheet: `yaget.UnitTest++.props`
 
 ## Build Steps
-* `cd` to builds
-* Execute `cmake .. -G"Visual Studio 15 2017 Win64"`
-
+* `cmake . -G"Visual Studio 15 2017 Win64"`
 
