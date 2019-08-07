@@ -3,3 +3,4 @@
 
 * [Modules](Modules)
 * [Compiler Notes](Compiler-Notes)
+* [Code Snippets](Code-Snippets)
