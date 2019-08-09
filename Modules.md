@@ -1,12 +1,15 @@
 ## General Note:
 `cmake . -G"Visual Studio 15 2017 Win64"`
 
-`cmake .. -G"Visual Studio 15 2017 Win64"`
-
 `cmake . -G"Visual Studio 16 2019"`
 
-`cmake .. -G"Visual Studio 16 2019"`
+* To rebuild cmake files, execute `del CMakeCache.txt`.
 
+* Recommended to create `build` or `builds` folder, cd there and then execute:
+
+  * `cmake .. -G"Visual Studio 15 2017 Win64"`
+
+  * `cmake .. -G"Visual Studio 16 2019"`
 
 ***
 # Assimp
@@ -18,10 +21,8 @@ Version in Use: `4.1.0`
 Property Sheet: `yaget.assimp.props`
 
 ## Build Steps
-* `cd` to assimp folder.
-* To use default compiler just execute `cmake .` otherwise specify compiler option `cmake . -G"Visual Studio 15 2017 Win64"`
-* To rebuild cmake files, execute `del CMakeCache.txt`.
-* If no zlib then: `cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 15 2017 Win64"`
+* If no zlib then use `-D` option:
+  * `cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 15 2017 Win64"`
 
 ***
 
