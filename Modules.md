@@ -76,15 +76,11 @@ Notes:
 
 From: [DirectXTK web site](https://github.com/Microsoft/DirectXTK)
 
-Version in Use: `July 18, 2016`
+Version in Use: `June 30, 2019 `
 
 Property Sheet: `yaget.DXTK.props`
 
 ## Build Steps
-* Build DirectXTK_Desktop_2015_DXSDK.sln
-
-
-NOTES for new version:
 * DirectXTK_Desktop_2017_DXSDK.sln
 
 ***
