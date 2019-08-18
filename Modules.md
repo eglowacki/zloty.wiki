@@ -83,6 +83,10 @@ Property Sheet: `yaget.DXTK.props`
 ## Build Steps
 * Build DirectXTK_Desktop_2015_DXSDK.sln
 
+
+NOTES for new version:
+* DirectXTK_Desktop_2017_DXSDK.sln
+
 ***
 
 # Bullet
