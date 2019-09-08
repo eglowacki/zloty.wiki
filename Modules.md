@@ -85,6 +85,19 @@ Property Sheet: `yaget.DXTK.props`
 * DirectXTK_Desktop_2019_Win10.sln
 
 ***
+# DirectXTex
+
+From: [DirectXTek web site](https://github.com/Microsoft/DirectXTek)
+
+Version in Use: `August 21, 2019`
+
+Property Sheet: `yaget.DirectXTex.props`
+
+## Build Steps
+* DirectXTK_Desktop_2017_DXSDK.sln
+* DirectXTK_Desktop_2019_Win10.sln
+
+***
 
 # Bullet
 
