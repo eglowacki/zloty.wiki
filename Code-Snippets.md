@@ -25,3 +25,5 @@ uint32_t checksum = 0;
     return checksum;
 
 }
+
+[IDXGI Factory Sample](https://cpp.hotexamples.com/examples/-/IDXGIFactory/-/cpp-idxgifactory-class-examples.html)
