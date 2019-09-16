@@ -116,7 +116,7 @@ From: [nlohmann Json web site](https://github.com/nlohmann/json/releases)
 
 Version in Use: `3.7.0`
 
-Property Sheet: `yaget.nlohmannj_ason.props`
+Property Sheet: `yaget.nlohmann_jason.props`
 
 ## Build Steps
 * Includes only library
