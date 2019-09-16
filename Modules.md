@@ -114,7 +114,7 @@ Property Sheet: `yaget.Bullet.props`
 
 From: [nlohmann Json web site](https://github.com/nlohmann/json/releases)
 
-Version in Use: `3.6.1`
+Version in Use: `3.7.0`
 
 Property Sheet: `yaget.nlohmannj_ason.props`
 
