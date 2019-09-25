@@ -6,9 +6,7 @@
 * To rebuild cmake files, execute `del CMakeCache.txt`.
 
 * Recommended to create `build` or `builds` folder, cd there and then execute:
-
   * `cmake .. -G"Visual Studio 15 2017 Win64"`
-
   * `cmake .. -G"Visual Studio 16 2019"`
 
 ***
@@ -23,6 +21,7 @@ Property Sheet: `yaget.assimp.props`
 ## Build Steps
 * If no zlib then use `-D` option:
   * `cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 15 2017 Win64"`
+  * `cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 16 2019"`
 
 Notes: 
 `HOW TO GET BASIC SHAPES (SPHERE, CUBE, ...) EASILY`
