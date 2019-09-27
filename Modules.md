@@ -94,8 +94,9 @@ Version in Use: `August 21, 2019`
 Property Sheet: `yaget.DirectXTex.props`
 
 ## Build Steps
-* DirectXTek_Desktop_2017.sln
-* DirectXTek_Desktop_2019.sln
+* DirectXTek_Desktop_2017_Win10.sln
+* DirectXTek_Desktop_2019_Win10.sln
+    * DirectXTex\DirectXTex_Desktop_2019_Win10.vcxproj
 
 ***
 
