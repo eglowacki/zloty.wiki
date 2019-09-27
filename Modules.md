@@ -6,8 +6,8 @@
 * To rebuild cmake files, execute `del CMakeCache.txt`.
 
 * Recommended to create `build` or `builds` folder, cd there and then execute:
-  * `cmake .. -G"Visual Studio 15 2017 Win64"`
-  * `cmake .. -G"Visual Studio 16 2019"`
+  * `cmake ../ -G"Visual Studio 15 2017 Win64"`
+  * `cmake ../ -G"Visual Studio 16 2019"`
 
 ***
 # Assimp
