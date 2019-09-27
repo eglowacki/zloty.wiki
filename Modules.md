@@ -82,6 +82,7 @@ Property Sheet: `yaget.DXTK.props`
 ## Build Steps
 * DirectXTK_Desktop_2017_Win10.sln
 * DirectXTK_Desktop_2019_Win10.sln
+    * DirectXTK_Desktop_2019.vcxproj
 
 ***
 # DirectXTex
