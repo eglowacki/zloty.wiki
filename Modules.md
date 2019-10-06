@@ -146,3 +146,16 @@ Property Sheet: `yaget.UnitTest++.props`
 ## Build Steps
 * `cmake . -G"Visual Studio 15 2017 Win64"`
 
+***
+# imGui
+
+From: [imGui web site](https://github.com/ocornut/imgui)
+
+Version in Use: `1.74`
+
+Property Sheet: `yaget.imgui.props`
+
+## Build Steps
+* Include files directly in a project
+
+***
