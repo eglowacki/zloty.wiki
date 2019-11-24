@@ -22,3 +22,15 @@ C:/Program Files (x86)/Microsoft Visual Studio/2017/Community/VC/Tools/MSVC/**14
 The C/CXX compiler identification is MSVC `19.22.27905.0`
 
 C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/MSVC/**14.22.27905**/bin/Hostx64/x64/cl.exe
+
+**VC++ Notes**
+
+To enable multi-core compile:
+
+Hello, in VS2019 16.3. We have added an experimental feature to address this issue. We will probably do a longer blog post talking about it. Here is the short version. These are environment variables to enable the feature.
+
+`set UseMultiToolTask=true // master switch`
+
+`set EnforceProcessCountAcrossBuilds=true // enforce max CL`
+
+`set MultiProcMaxCount=### // max number of jobs, default eqs # logical processors`
