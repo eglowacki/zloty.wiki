@@ -9,6 +9,10 @@
   * `cmake ../ -G"Visual Studio 15 2017 Win64"`
   * `cmake ../ -G"Visual Studio 16 2019"`
 
+* Deployment command line:
+
+   `$(YAGET_ROOT_FOLDER)\DevTools\DependencyDeployment\deploy.py --root=$(YAGET_ROOT_FOLDER) --configuration=$(Configuration) --destination=$(YAGET_RUN_FOLDER) --metafile=$(ProjectDir)$(TargetName).deployment`
+
 ***
 # Assimp
 
