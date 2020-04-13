@@ -36,3 +36,5 @@ Hello, in VS2019 16.3. We have added an experimental feature to address this iss
 `set MultiProcMaxCount=### // max number of jobs, default eqs # logical processors`
 
 Sample for VS Extension/Addin [link](https://docs.microsoft.com/en-us/visualstudio/extensibility/extensibility-hello-world?view=vs-2019)
+
+[Use the Microsoft Unit Testing Framework](https://github.com/MicrosoftDocs/visualstudio-docs/blob/master/docs/test/how-to-use-microsoft-test-framework-for-cpp.md)
