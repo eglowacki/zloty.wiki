@@ -1,75 +1,77 @@
 Configuration file template:
 
-    "Configuration": {
-        "Debug": {
-            "Flags": {
-                "BuildId": -1,
-                "Gui": true,
-                "MetricGather": false,
-                "Physics": true,
-                "SuppressUI": false
-            },
-            "Logging": {
-                "Filters": [
-                    "MAIN",
-                    "TEST"
-                ],
-                "Level": "EROR",
-                "Outputs": {
-                    "Console": {
-                        "Key1": "Value1"
-                    }
+    "Debug": {
+        "Flags": {
+            "BuildId": -1,
+            "Gui": true,
+            "MetricGather": false,
+            "Physics": true,
+            "SuppressUI": false
+        },
+        "Logging": {
+            "Filters": [
+                "MAIN",
+                "TEST"
+            ],
+            "Level": "EROR",
+            "Outputs": {
+                "Console": {
+                    "Key1": "Value1"
                 }
-            },
-            "Metrics": {
-                "AllowFallbackToFile": false,
-                "AllowSocketConnection": false
-            },
-            "Threads": {
-                "App": 0,
-                "Blob": 0,
-                "VTS": 0,
-                "VTSSections": 0
             }
         },
-        "Graphics": {
-            "Device": "",
-            "MemoryReport": false
+        "Metrics": {
+            "AllowFallbackToFile": false,
+            "AllowSocketConnection": false
         },
-        "GuiScheme": {
-            "ActiveText": "0, 1, 0, 1",
-            "InactiveText": "0.2, 0.4, 0, 1",
-            "InfoText": "0.9, 0.9, 0, 1",
-            "KeyText": "0.2, 1, 0.9, 1",
-            "NodeText": "0.6, 0.6, 0.6, 1",
-            "SectionText": "0, 0.7, 1, 1",
-            "ValueText": "0.9, 0.8, 1, 1"
+        "Threads": {
+            "App": 0,
+            "Blob": 0,
+            "VTS": 0,
+            "VTSSections": 0
+        }
+    },
+    "Graphics": {
+        "Device": "",
+        "MemoryReport": false
+    },
+    "Init": {
+        "Aliases": {
+            "$(AliasOne)": {
+                "Path": "Folder1",
+                "ReadOnly": true
+            }
         },
-        "Init": {
-            "Aliases": {
-                "$(AliasOne)": {
-                    "Path": "Folder1",
-                    "ReadOnly": true
+        "VTS": [
+            {
+                "BinTester3": {
+                    "Converters": "BINNER",
+                    "Filters": [
+                        "*.bin"
+                    ],
+                    "Path": [
+                        "$(Temp)/section-11"
+                    ],
+                    "ReadOnly": false,
+                    "Recursive": true
                 }
             },
-            "LogicTick": 60,
-            "VTS": [
-                {
-                    "BinTester3": {
-                        "Converters": "BINNER",
-                        "Filters": [
-                            "*.bin"
-                        ],
-                        "Path": [
-                            "$(Temp)/section-11"
-                        ],
-                        "ReadOnly": false,
-                        "Recursive": true
-                    }
+            {
+                "BinTester4": {
+                    "Converters": "FOOER",
+                    "Filters": [
+                        "*.foo"
+                    ],
+                    "Path": [
+                        "$(Temp)/section-417"
+                    ],
+                    "ReadOnly": true,
+                    "Recursive": false
                 }
-            ]
-        },
-        "Runtime": {
-            "DpiScaleFactor": 1.0
-        }
+            }
+        ]
+    },
+    "Runtime": {
+        "DpiScaleFactor": 1.0
     }
+}
