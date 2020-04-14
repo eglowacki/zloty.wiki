@@ -74,4 +74,3 @@ Configuration file template:
     "Runtime": {
         "DpiScaleFactor": 1.0
     }
-}
