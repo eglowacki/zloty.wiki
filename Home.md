@@ -4,5 +4,4 @@
 * [Modules](Modules)
 * [Compiler Notes](Compiler-Notes)
 * [Code Snippets](Code-Snippets)
-* [Code Snippets](Code-Snippets)
 * [Data and Configuration Files](Data-and-Configuration-Files)
