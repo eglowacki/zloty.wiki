@@ -43,6 +43,8 @@ Sample for VS Extension/Addin [link](https://docs.microsoft.com/en-us/visualstud
 
 Use `default.natstepfilter` file and add these lines:
 
+(located at: `c:\Program Files (x86)\Microsoft Visual Studio\2019\Community\Common7\Packages\Debugger\Visualizers`)
+
 `<Function><Name>pybind11::detail::object_api<.*>::attr</Name><Action>NoStepInto</Action></Function>`
 
 `<Function><Name>pybind11::detail::collect_arguments.*</Name><Action>NoStepInto</Action></Function>`
