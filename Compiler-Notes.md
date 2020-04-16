@@ -38,3 +38,15 @@ Hello, in VS2019 16.3. We have added an experimental feature to address this iss
 Sample for VS Extension/Addin [link](https://docs.microsoft.com/en-us/visualstudio/extensibility/extensibility-hello-world?view=vs-2019)
 
 [Use the Microsoft Unit Testing Framework](https://github.com/MicrosoftDocs/visualstudio-docs/blob/master/docs/test/how-to-use-microsoft-test-framework-for-cpp.md)
+
+**Customize Debugging in Visual Studio 2019**
+
+Use `default.natstepfilter` file and add these lines:
+
+`<Function><Name>pybind11::detail::object_api<.*>::attr</Name><Action>NoStepInto</Action></Function>`
+
+`<Function><Name>pybind11::detail::collect_arguments.*</Name><Action>NoStepInto</Action></Function>`
+
+`<Function><Name>pybind11::detail::object_api<.*>::derived</Name><Action>NoStepInto</Action></Function>`
+
+`<Function><Name>pybind11::detail::accessor.*</Name><Action>NoStepInto</Action></Function>`
