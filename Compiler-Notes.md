@@ -52,3 +52,6 @@ Use `default.natstepfilter` file and add these lines:
 `<Function><Name>pybind11::detail::object_api<.*>::derived</Name><Action>NoStepInto</Action></Function>`
 
 `<Function><Name>pybind11::detail::accessor.*</Name><Action>NoStepInto</Action></Function>`
+
+
+**Debugging Python and C++**
