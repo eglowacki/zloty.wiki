@@ -56,4 +56,4 @@ Use `default.natstepfilter` file and add these lines:
 
 **Debugging Python and C++**
 
-![Python Debugging](https://user-images.githubusercontent.com/16438422/79521165-53f95200-800d-11ea-8d43-bb74afadd3b4.png)
+![Python Debugging](https://user-images.githubusercontent.com/16438422/79522229-03372880-8010-11ea-9f7f-ed5e5096b04f.png)
