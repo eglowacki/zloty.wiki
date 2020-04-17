@@ -57,3 +57,7 @@ Use `default.natstepfilter` file and add these lines:
 **Debugging Python and C++**
 
 ![Python Debugging](https://user-images.githubusercontent.com/16438422/79522229-03372880-8010-11ea-9f7f-ed5e5096b04f.png)
+
+1. Turn off **Enable Just My Code** checkbox.
+1. Select project for python debugging.
+1. Select **Python/Native Debugging** from combo box.
