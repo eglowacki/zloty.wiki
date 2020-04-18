@@ -1,0 +1,81 @@
+## Calculate file checksum:
+
+uint32_t checksum(std::ifstream& file)
+
+{
+    
+uint32_t checksum = 0;
+
+    unsigned shift = 0;
+
+    for (uint32_t ch = file.get(); file; ch = file.get()) {
+
+        checksum += (ch << shift);
+
+        shift += 8;
+
+        if (shift == 32) {
+
+            shift = 0;
+
+        }
+
+    }
+
+    return checksum;
+
+}
+
+[IDXGI Factory Sample](https://cpp.hotexamples.com/examples/-/IDXGIFactory/-/cpp-idxgifactory-class-examples.html)
+
+## Clear Terminal
+
+Filling:
+
+CONSOLE_SCREEN_BUFFER_INFO Info
+GetConsoleWindowInfo(ConsoleHandle, &Info) ;
+SHORT Width = Info.srWindow.Right - Info.srWindow.Left + 1 ;
+for ( SHORT N = Info.srWindow.Top ; N <= Info.srWindow.Bottom ; ++N ) {
+	DWORD Chars ;
+	COORD Pos = { Info.srWindow.Left, N } ;
+	FillConsoleOutputCharacter(ConsoleHandle, ' ', Width, Pos, &Chars) ;
+	FillConsoleOutputAttribute(ConsoleHandle, attr, Width, Pos, &Chars) ;
+}
+COORD TopLeft = { Info.srWindow.Left, Info.srWindow.Top } ;
+SetConsoleCursorPosition(ConsoleHandle, TopLeft) ;
+Scrolling:
+
+CONSOLE_SCREEN_BUFFER_INFO Info
+GetConsoleWindowInfo(ConsoleHandle, &Info) ;
+CHAR_INFO space ;
+space.Char.AsciiChar = ' ' ;
+space.Attributes = attr ;
+SHORT Height = Info.srWindow.Bottom - Info.srWindow.Top + 1 ;
+COORD Origin = { Info.srWindow.Left, Info.srWindow.Top - Height } ;
+ScrollConsoleScreenBuffer(ConsoleHandle, &Info.srWindow, NULL, Origin, &space) ;
+COORD TopLeft = { Info.srWindow.Left, Info.srWindow.Top } ;
+SetConsoleCursorPosition(ConsoleHandle, TopLeft) ;
+
+Use importlib to programmatically import modules
+The importlib provides a simple import_module function that accepts a string name with dot separators. It works just like a normal import except it uses a string to store the name. On import, the file is executed and the module object is returned. If you only need the code run on import it is not necessary to store the returned module.
+
+
+Use importlib to programmatically import modules
+The importlib provides a simple import_module function that accepts a string name with dot separators. It works just like a normal import except it uses a string to store the name. On import, the file is executed and the module object is returned. If you only need the code run on import it is not necessary to store the returned module.
+
+Use importlib to programmatically import modules
+The importlib provides a simple import_module function that accepts a string name with dot separators. It works just like a normal import except it uses a string to store the name. On import, the file is executed and the module object is returned. If you only need the code run on import it is not necessary to store the returned module.
+
+## Import Python Module by String Name
+`import importlib`
+
+`# Contrived example of generating a module named as a string`
+`full_module_name = "mypackage." + "mymodule"`
+
+`# The file gets executed upon import, as expected.`
+`mymodule = importlib.import_module(full_module_name)`
+
+`# Then you can use the module like normal`
+`mymodule.func1()`
+`mymodule.func2()`
+
