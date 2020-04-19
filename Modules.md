@@ -184,3 +184,18 @@ Property Sheet: `yaget.boost.props`
 			b2 -j8 address-model=64 architecture=x86 link=shared threading=multi runtime-link=shared --with-thread --build-type=minimal stage variant=debug
 			b2 -j8 address-model=64 architecture=x86 link=shared threading=multi runtime-link=shared --with-thread --build-type=minimal stage variant=release
 
+
+***
+# Python
+
+From: [Python web site](https://www.python.org/)
+
+Version in Use: `3.8.2`
+
+Property Sheet: `yaget.Python`
+
+## Build Steps
+
+cd to PCbuild\
+run build.bat -c Debug -p x64
+    build.bat -c Release -p x64
