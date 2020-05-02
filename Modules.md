@@ -199,3 +199,15 @@ Property Sheet: `yaget.Python`
 cd to PCbuild\
 run build.bat -c Debug -p x64
     build.bat -c Release -p x64
+
+***
+# {fmt}
+
+From: [fmt web site](https://github.com/fmtlib/fmt)
+
+Version in Use: `6.2.0`
+
+Property Sheet: `yaget.fmt`
+
+## Build Steps
+Supports cmake
