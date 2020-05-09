@@ -11,6 +11,10 @@ Recommended to create `build` or `builds` folder, `cd` there and then execute:
 
 `cmake ../ -G"Visual Studio 16 2019 Win64" -A x64`
 
+`cmake --build . --config Debug`
+
+`cmake --build . --config Release`
+
 To rebuild cmake files, execute del CMakeCache.txt.
 ***
 
