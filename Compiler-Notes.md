@@ -15,6 +15,8 @@ Recommended to create `build` or `builds` folder, `cd` there and then execute:
 
 `cmake --build . --config Release`
 
+`cmake --build . --config Release --target <project_name>`
+
 To rebuild cmake files, execute del CMakeCache.txt.
 ***
 
