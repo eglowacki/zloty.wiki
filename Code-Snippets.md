@@ -97,3 +97,15 @@ These are my notes to install third-party packages for this version of Python us
 1. Download get-pip.py and install `pip: > python get-pip.py`
 
 1. You can now install (and, by [2], import) third-party packages with: `> python -m pip install ...` where `...` is the list of package names
+
+## Adding Python and PythonPath to the Windows environment:
+
+**Add**
+
+`PY_HOME: C:\Python27`
+
+`PYTHONPATH: %PY_HOME%\Lib;%PY_HOME%\DLLs;%PY_HOME%\Lib\lib-tk;C:\another-library`
+
+**Append**
+
+`path: %PY_HOME%;%PY_HOME%\Scripts\`
