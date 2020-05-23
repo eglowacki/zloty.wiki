@@ -9,8 +9,11 @@
   * `cmake ../ -G"Visual Studio 15 2017 Win64"`
   * `cmake ../ -G"Visual Studio 15 2017 Win64" -A x64`
   * `cmake ../ -G"Visual Studio 16 2019"`
-  * Build `devenv <nameof solutions file> /build <Debug/Release option>`
+  * Build `devenv <name of solutions file> /build <Debug/Release option>`
 
+      `devenv Coordinator.sln /build Debug`
+
+      `devenv Coordinator.sln /build Release`
 
 * Deployment command line:
 
