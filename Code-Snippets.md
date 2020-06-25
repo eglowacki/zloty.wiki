@@ -1,3 +1,14 @@
+## Using initializer_list to print
+
+    // a generic lambda that prints its arguments to stdout
+    auto printer = [] (auto a, auto && ...args) {
+        std::cout << a;
+        (void)std::initializer_list<int>{
+            ((void)(std::cout << " " << args), 1)...
+        };
+        std::cout << "\n";
+    };
+
 ## Calculate file checksum:
 
 uint32_t checksum(std::ifstream& file)
