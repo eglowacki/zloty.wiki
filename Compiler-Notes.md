@@ -9,7 +9,7 @@ Recommended to create `build` or `builds` folder, `cd` there and then execute:
 
 `cmake ../ -G"Visual Studio 15 2017 Win64"`
 
-`cmake ../ -G"Visual Studio 16 2019 Win64" -A x64`
+`cmake ../ -G"Visual Studio 16 2019" -A x64`
 
 `cmake --build . --config Debug`
 
