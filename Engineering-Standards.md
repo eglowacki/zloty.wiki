@@ -3,8 +3,9 @@
 ***
 ### Logging:
 
-* Debug
-* Info
-* Notice
-* Warning
-* Error
+* Debug - Low White
+* Info - Intensity White
+* Notice - Green
+* Warning - Orange
+* Error - Red
+* Crit - Pinkish
