@@ -3,7 +3,9 @@
 
 `cmake . -G"Visual Studio 16 2019"`
 
-`devenv <nameof solutions file> /build <Debug/Release option>` 
+`devenv <nameof solutions file> /build <Debug/Release option>`
+
+`msbuild <nameof solutions file> /p:Configuration=<Debug/Release>;Platform=x64`
 
 Recommended to create `build` or `builds` folder, `cd` there and then execute:
 
