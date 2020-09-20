@@ -5,7 +5,7 @@
 
 `devenv <nameof solution file> /build <Debug/Release option>`
 
-* `msbuild <nameof solution file> /p:Configuration=<Debug/Release>;Platform=x64`
+* `msbuild <nameof solution file> -p:Configuration=<Debug/Release>;Platform=x64`
 
   * `msbuild YagetCore-Test.sln -p:Configuration=Debug;Platform=x64 -m`
   * `msbuild YagetCore-Test.sln -p:Configuration=Release;Platform=x64 -m`
