@@ -7,8 +7,8 @@
 
 * `msbuild <nameof solution file> /p:Configuration=<Debug/Release>;Platform=x64`
 
-  * `msbuild YagetCore-Test.sln /p:Configuration=Debug;Platform=x64 -m`
-  * `msbuild YagetCore-Test.sln /p:Configuration=Release;Platform=x64 -m`
+  * `msbuild YagetCore-Test.sln -p:Configuration=Debug;Platform=x64 -m`
+  * `msbuild YagetCore-Test.sln -p:Configuration=Release;Platform=x64 -m`
 
 Recommended to create `build` or `builds` folder, `cd` there and then execute:
 
