@@ -74,3 +74,20 @@ Configuration file template:
     "Runtime": {
         "DpiScaleFactor": 1.0
     }
+
+
+
+Environment Aliases:
+   Alias: '$(AppDataFolder)'       = 'C:/Users/edgar/AppData/Local/YagetConfigurator'
+   Alias: '$(AppFolder)'           = 'C:/Development/yaget/branch/zloty/development/bin/YagetConfigurator/x64.Debug'
+   Alias: '$(AppName)'             = 'YagetConfigurator'
+   Alias: '$(AppPathName)'         = 'C:/Development/yaget/branch/zloty/development/bin/YagetConfigurator/x64.Debug/YagetConfigurator'
+   Alias: '$(BuildConfiguration)'  = 'Debug'
+   Alias: '$(ConfigurationFolder)' = 'C:/Development/yaget/branch/zloty/development/bin/YagetConfigurator/x64.Debug'
+   Alias: '$(ExecutableName)'      = 'YagetConfigurator.exe'
+   Alias: '$(LogFolder)'           = 'C:/Users/edgar/Saved Games/YagetConfigurator/Logs'
+   Alias: '$(RootFolder)'          = 'C:/Development/yaget'
+   Alias: '$(SaveDataFolder)'      = 'C:/Users/edgar/Saved Games/YagetConfigurator/Saves'
+   Alias: '$(ScreenshotFolder)'    = 'C:/Users/edgar/Pictures/Screenshots/YagetConfigurator'
+   Alias: '$(Temp)'                = 'C:/Users/edgar/AppData/Local/Temp/YagetConfigurator'
+   Alias: '$(UserDataFolder)'      = 'C:/Users/edgar/Saved Games/YagetConfigurator'
