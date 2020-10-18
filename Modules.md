@@ -175,16 +175,16 @@ Property Sheet: `yaget.imgui.props`
 
 From: [boost web site](https://www.boost.org)
 
-Version in Use: `1.72.0`
+Version in Use: `1.74.0`
 
 Property Sheet: `yaget.boost.props`
 
 ## Build Steps
 		Run 'x64 Native Tools Command Prompt for VS 2017'
-		Go to boost_1_70_0 and execute:
+		Go to boost_1_74_0 and execute:
 			bootstrap
 			.\b2			// This will build entire library, use options below to constrain what configuration types you want to build
-						// as of December 2019, it seems that .\b2 command builed both, debug and release. I have not checked it other configurations were build at that time
+						// as of December 2019, it seems that .\b2 command build both, debug and release. I have not checked it other configurations were build at that time
 		Build as static
 			b2 -j8 address-model=64 architecture=x86 link=static threading=multi runtime-link=shared --build-type=complete stage variant=debug
 			b2 -j8 address-model=64 architecture=x86 link=static threading=multi runtime-link=shared --build-type=complete stage variant=release
