@@ -1,3 +1,8 @@
+## Multithreading DX11
+* The rendering thread is not the message-pump thread.
+* The thread executing a DXGI API is not the same thread that created the window.
+* [MSDND DX11 Link](https://docs.microsoft.com/en-us/windows/win32/direct3ddxgi/d3d10-graphics-programming-guide-dxgi)
+
 ## Using initializer_list to print
 
     // a generic lambda that prints its arguments to stdout
