@@ -1,3 +1,23 @@
+Sample 1 (for all rows):
+
+`UPDATE Products SET Price = Price + 50`
+
+Sample 2 (for a specific row):
+
+`UPDATE Products SET Price = Price + 50 WHERE ProductID = 1`
+
+Sample 3 (generic):
+
+`UPDATE {Table} SET {Column} = {Column} + {Value} WHERE {Condition}`
+
+Where:
+
+* `{Table}` - table name
+* `{Column}` - column name
+* `{Value}` - a number by which column's value should be increased or decreased
+* `{Condition}` - some condition if any
+
+
 ## Multithreading DX11
 * The rendering thread is not the message-pump thread.
 * The thread executing a DXGI API is not the same thread that created the window.
