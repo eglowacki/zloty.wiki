@@ -1,17 +1,17 @@
 ### 2017 and 2019 compiler cmake options  
+`cmake . -G"Visual Studio 16 2019" -Ax64`  
 `cmake . -G"Visual Studio 15 2017 Win64"`  
-`cmake . -G"Visual Studio 16 2019"`  
 `devenv <nameof solution file> /build <Debug/Release option>`  
-* `msbuild <nameof solution file> -p:Configuration=<Debug/Release>;Platform=x64`  
+* `msbuild <name_of_solution_file> -p:Configuration=<Debug/Release>;Platform=x64`  
   * `msbuild YagetCore-Test.sln -p:Configuration=Debug;Platform=x64 -m`  
   * `msbuild YagetCore-Test.sln -p:Configuration=Release;Platform=x64 -m`  
 Recommended to create `build` or `builds` folder, `cd` there and then execute:  
 `cmake ../ -G"Visual Studio 15 2017 Win64"`  
-`cmake ../ -G"Visual Studio 16 2019" -A x64`  
+`cmake ../ -G"Visual Studio 16 2019" -Ax64`  
 `cmake --build . --config Debug`  
 `cmake --build . --config Release`  
 `cmake --build . --config Release --target <project_name>`  
-To rebuild cmake files, execute del CMakeCache.txt.  
+To rebuild cmake files, execute `del CMakeCache.txt`  
 ***  
 **Building for: Visual Studio 15 2017 Win64:**  
 The C/CXX compiler identification is MSVC `19.16.27032.1`  
