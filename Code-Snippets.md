@@ -1,3 +1,9 @@
+## Use std::string_view with printf
+Everyone knows that printf outputs strings in a way that is%s(Please don’t format strings directly from strings.)%sSome parameters can also be accepted in the form of:%.Ns。 N stands for the number of output characters in the string, and the first three characters are the output.%.3s。 More powerful is that N can be a character.*The characters representing the output are passed in through parameters, so the way string_view is output through the printf family is
+
+`printf("%.*s", int(sv.length()), sv.data());`
+
+## How to update DB row
 Sample 1 (for all rows):  
 `UPDATE Products SET Price = Price + 50`  
 Sample 2 (for a specific row):  
