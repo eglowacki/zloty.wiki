@@ -10,3 +10,6 @@
 Helpers:
 
 https://ardalis.com/add-images-easily-to-github
+
+Math Library
+https://github.com/petiaccja/Mathter
