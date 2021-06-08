@@ -13,3 +13,41 @@ https://ardalis.com/add-images-easily-to-github
 
 Math Library
 https://github.com/petiaccja/Mathter
+
+## Notes to myself:
+
+Physical Device = IDXGIAdapter(1)
+
+Logical Device = ID3D12Device (ID3D11Device)
+
+Queue = ID3D12CommandQueue (ID3D11DeviceContext)
+
+Command Pool = ID3D12CommandAllocator (ID3D11DeviceContext)
+
+Frame Backing, Window Surface = ID3D11Texture2D (ID3D11Texture2D)
+
+Swap Chain = IDXGISwapChain3 (IDXGISwapChain)
+
+Frame Buffers = IDXGISwapChain3 (ID3D11RenderTargetView)
+
+Texture = ID3D12Resource (ID3D11Texture2D)
+
+Buffer = ID3D12Resource (ID3D11Buffer)
+
+Shader = ID3DBlob (ID3D11VertexShader or ID3D11PixelShader)
+
+Shader Bindings = ID3D12RootSignature (ID3D11DeviceContext::VSSetConstantBuffers(...))
+
+Pipeline = ID3D12PipelineState (Various State Calls)
+
+Command Buffer = ID3D12GraphicsCommandList (ID3D11DeviceContext)
+
+Command List = ID3D12CommandList[] (ID3D11CommandList)
+
+Fence = ID3D12Fence (ID3D11Fence)
+
+Barriers = ID3D12Fence (ID3D11Fence)
+
+Semaphore = HANDLE (HANDLE)
+
+Texture Alignment = Top Left (Top Left)
