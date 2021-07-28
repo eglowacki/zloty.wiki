@@ -14,6 +14,7 @@ https://ardalis.com/add-images-easily-to-github
 Math Library
 https://github.com/petiaccja/Mathter
 
+Template Video
 https://www.youtube.com/watch?v=MLV4IVc4SwI
 
 ## Notes to myself:
