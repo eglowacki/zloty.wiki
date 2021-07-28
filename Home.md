@@ -14,6 +14,8 @@ https://ardalis.com/add-images-easily-to-github
 Math Library
 https://github.com/petiaccja/Mathter
 
+https://www.youtube.com/watch?v=MLV4IVc4SwI
+
 ## Notes to myself:
 
 Physical Device = IDXGIAdapter(1)
