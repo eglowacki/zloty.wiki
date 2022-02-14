@@ -15,6 +15,8 @@ https://github.com/wqking/eventpp
 * Deployment command line:  
    `$(YAGET_ROOT_FOLDER)\DevTools\DependencyDeployment\deploy.py --root=$(YAGET_ROOT_FOLDER) --configuration=$(Configuration) --destination=$(YAGET_RUN_FOLDER) --metafile=$(ProjectDir)$(TargetName).deployment`  
 ***  
+## Libraries used by Yaget
+
 |Name|Version|Link|Prop Sheet|Projects to Build|
 |---|---|---|---|---|
 | Assimp | 4.1.0 | [web site](http://www.assimp.org) | yaget.assimp.props | cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 16 2019" |
