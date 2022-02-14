@@ -15,6 +15,13 @@ https://github.com/wqking/eventpp
 * Deployment command line:  
    `$(YAGET_ROOT_FOLDER)\DevTools\DependencyDeployment\deploy.py --root=$(YAGET_ROOT_FOLDER) --configuration=$(Configuration) --destination=$(YAGET_RUN_FOLDER) --metafile=$(ProjectDir)$(TargetName).deployment`  
 ***  
+|Name|Version|Link|Prop Sheet|Projects to Build|
+|---|---|---|---|---|
+| Assimp | 4.1.0 | http://www.assimp.org | yaget.assimp.props | cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 16 2019" |
+| DirectXTK | June 30, 2019 | https://github.com/Microsoft/DirectXTK | yaget.DXTK.props | DirectXTK_Desktop_2019.vcxproj |
+| DirectXTek | August 21, 2019 | https://github.com/Microsoft/DirectXTek | yaget.DirectXTex.props | DirectXTex\DirectXTex_Desktop_2019_Win10.vcxproj |
+
+***
 # Assimp  
 From: [assimp web page](http://www.assimp.org/)  
 Version in Use: `4.1.0`  
@@ -50,7 +57,7 @@ Notes:
 ***  
 # DirectXTK  
 From: [DirectXTK web site](https://github.com/Microsoft/DirectXTK)  
-Version in Use: `June 30, 2019 `  
+Version in Use: `June 30, 2019`  
 Property Sheet: `yaget.DXTK.props`  
 ## Build Steps  
 * DirectXTK_Desktop_2017_Win10.sln  
