@@ -17,9 +17,9 @@ https://github.com/wqking/eventpp
 ***  
 |Name|Version|Link|Prop Sheet|Projects to Build|
 |---|---|---|---|---|
-| Assimp | 4.1.0 | http://www.assimp.org | yaget.assimp.props | cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 16 2019" |
-| DirectXTK | June 30, 2019 | https://github.com/Microsoft/DirectXTK | yaget.DXTK.props | DirectXTK_Desktop_2019.vcxproj |
-| DirectXTek | August 21, 2019 | https://github.com/Microsoft/DirectXTek | yaget.DirectXTex.props | DirectXTex\DirectXTex_Desktop_2019_Win10.vcxproj |
+| Assimp | 4.1.0 | [web site](http://www.assimp.org) | yaget.assimp.props | cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 16 2019" |
+| DirectXTK | June 30, 2019 | [web site](https://github.com/Microsoft/DirectXTK) | yaget.DXTK.props | DirectXTK_Desktop_2019.vcxproj |
+| DirectXTek | August 21, 2019 | [web site](https://github.com/Microsoft/DirectXTek) | yaget.DirectXTex.props | DirectXTex\DirectXTex_Desktop_2019_Win10.vcxproj |
 
 ***
 # Assimp  
