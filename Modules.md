@@ -17,11 +17,11 @@ https://github.com/wqking/eventpp
 ***  
 ## Libraries used by Yaget
 
-|Name|Version|Link|Prop Sheet|Projects to Build|
-|---|---|---|---|---|
-| Assimp | 4.1.0 | [web site](http://www.assimp.org) | yaget.assimp.props | cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 16 2019" |
-| DirectXTK | June 30, 2019 | [web site](https://github.com/Microsoft/DirectXTK) | yaget.DXTK.props | DirectXTK_Desktop_2019.vcxproj |
-| DirectXTek | August 21, 2019 | [web site](https://github.com/Microsoft/DirectXTek) | yaget.DirectXTex.props | DirectXTex\DirectXTex_Desktop_2019_Win10.vcxproj |
+|Name|Version|Prop Sheet|Projects to Build|
+|---|---|---|---|
+| [Assimp](http://www.assimp.org) | 4.1.0 | yaget.assimp.props | cmake . -DASSIMP_BUILD_ZLIB=ON -G"Visual Studio 16 2019" |
+| [DirectXTK](https://github.com/Microsoft/DirectXTK) | June 30, 2019 | yaget.DXTK.props | DirectXTK_Desktop_2019.vcxproj |
+| [DirectXTek](https://github.com/Microsoft/DirectXTek) | August 21, 2019 | yaget.DirectXTex.props | DirectXTex\DirectXTex_Desktop_2019_Win10.vcxproj |
 
 ***
 # Assimp  
