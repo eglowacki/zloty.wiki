@@ -43,3 +43,6 @@ Use `default.natstepfilter` file and add these lines:
 1. Turn off **Enable Just My Code** checkbox.  
 1. Select project for python debugging.  
 1. Select **Python/Native Debugging** from combo box.  
+
+**VC++ build in Macros**
+https://docs.microsoft.com/en-us/cpp/build/reference/common-macros-for-build-commands-and-properties?view=msvc-170
