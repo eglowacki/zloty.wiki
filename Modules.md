@@ -7,6 +7,7 @@ https://github.com/wqking/eventpp
   * `cmake ../ -G"Visual Studio 15 2017 Win64"`  
   * `cmake ../ -G"Visual Studio 15 2017 Win64" -A x64`  
   * `cmake ../ -G"Visual Studio 16 2019" -A x64`  
+  * `cmake ../ -G"Visual Studio 17 2022" -A x64`  
   * `cmake --build . --config Debug`
   * `cmake --build . --config Release`
   * Build `devenv <name of solutions file> /build <Debug/Release option>`  
