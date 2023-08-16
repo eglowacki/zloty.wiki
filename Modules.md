@@ -16,6 +16,9 @@ https://github.com/wqking/eventpp
 * Deployment command line:  
    `$(YAGET_ROOT_FOLDER)\DevTools\DependencyDeployment\deploy.py --root=$(YAGET_ROOT_FOLDER) --configuration=$(Configuration) --destination=$(YAGET_RUN_FOLDER) --metafile=$(ProjectDir)$(TargetName).deployment`  
 ***  
+## Libraries to look
+* https://github.com/marktsuchida/vcxproj-stream-editor
+
 ## Libraries used by Yaget
 
 |Name|Version|Prop Sheet|Projects to Build|Notes|
