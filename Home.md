@@ -5,7 +5,7 @@
 * [Compiler Notes](Compiler-Notes)
 * [Code Snippets](Code-Snippets)
 * [Data and Configuration Files](Data-and-Configuration-Files)
-* [Setup Development Environment](Setup_Development_Environment)
+* [Setup Development Environment](Setup-Development-Environment)
 
 ***
 Helpers:
