@@ -18,6 +18,7 @@ https://github.com/wqking/eventpp
 ***  
 ## Libraries to look
 * https://github.com/marktsuchida/vcxproj-stream-editor
+* https://github.com/ggerganov/imtui
 
 ## Libraries used by Yaget
 
