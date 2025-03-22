@@ -2,6 +2,8 @@ https://github.com/wqking/eventpp
 
 https://github.com/qlibs/mp
 
+https://github.com/bombela/backward-cpp
+
 ## General Note:  
 `cmake . -G"Visual Studio 15 2017 Win64"`  
 `cmake . -G"Visual Studio 16 2019"`  
