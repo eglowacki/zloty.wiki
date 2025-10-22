@@ -7,12 +7,17 @@ https://github.com/bombela/backward-cpp
 ## General Note:  
 
 Suggested folder layout
-
-`Dependencies`  
-`    flatbuffers`  
-`    builds`  
-`        flatbuffers`
-
+```
+Dependencies
+    |
+    -- flatbuffers
+    -- <other libraries>
+    |
+    -- builds
+        |
+        -- flatbuffers
+        -- <other builds>
+```
 `cmake ../../flatbuffers -G"Visual Studio 17 2022" -Ax64 -Wno-dev`  
 `cmake . -G"Visual Studio 15 2017 Win64"`  
 `cmake . -G"Visual Studio 16 2019"`  
