@@ -5,6 +5,15 @@ https://github.com/qlibs/mp
 https://github.com/bombela/backward-cpp
 
 ## General Note:  
+
+Suggested folder layout
+
+`Dependencies`  
+`    flatbuffers`  
+`    builds`  
+`        flatbuffers`
+
+`cmake ../../flatbuffers -G"Visual Studio 17 2022" -Ax64 -Wno-dev`  
 `cmake . -G"Visual Studio 15 2017 Win64"`  
 `cmake . -G"Visual Studio 16 2019"`  
 * To rebuild cmake files, execute `del CMakeCache.txt`.  
@@ -156,3 +165,6 @@ Version in Use: `6.2.0`
 Property Sheet: `yaget.fmt`  
 ## Build Steps  
 Supports cmake  
+
+***
+> 
