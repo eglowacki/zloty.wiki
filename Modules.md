@@ -32,8 +32,10 @@ Dependencies
   * Build `devenv <name of solutions file> /build <Debug/Release option>`  
       `devenv Coordinator.sln /build Debug`  
       `devenv Coordinator.sln /build Release`  
-* Deployment command line:  
+* Deployment command line as a tool in VC++:  
    `$(YAGET_ROOT_FOLDER)\DevTools\DependencyDeployment\deploy.py --root=$(YAGET_ROOT_FOLDER) --configuration=$(Configuration) --destination=$(YAGET_RUN_FOLDER) --metafile=$(ProjectDir)$(TargetName).deployment`  
+* Simplified command line options:  
+   `build.py --metafile=Modules --silent`
 ***  
 ## Libraries to look
 * https://github.com/marktsuchida/vcxproj-stream-editor
