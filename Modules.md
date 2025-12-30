@@ -18,6 +18,14 @@ Dependencies
         -- flatbuffers
         -- <other libraries>
 ```
+  
+```
+cmake ../../flatbuffers -G"Visual Studio 18 2026" -Ax64 -Wno-dev
+cmake --build . --config Debug
+cmake --build . --config Release
+```
+
+  
 `cmake ../../flatbuffers -G"Visual Studio 17 2022" -Ax64 -Wno-dev`  
  
 `cmake . -G"Visual Studio 15 2017 Win64"`  
