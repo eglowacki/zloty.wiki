@@ -4,6 +4,9 @@ https://github.com/qlibs/mp
 
 https://github.com/bombela/backward-cpp
 
+https://github.com/ArthurSonzogni/FTXUI?tab=readme-ov-file
+
+
 ## General Note:  
 
 Suggested folder layout
