@@ -18,6 +18,9 @@ https://github.com/petiaccja/Mathter
 Template Video
 https://www.youtube.com/watch?v=MLV4IVc4SwI
 
+***
+* [Learning D3D12 from D3D11 - Alex Tardiff](https://alextardif.com/eden.html)
+***
 ## Notes to myself:
 
 Physical Device = IDXGIAdapter(1)
