@@ -21,6 +21,7 @@ https://www.youtube.com/watch?v=MLV4IVc4SwI
 ***
 * [Learning D3D12 from D3D11 - Alex Tardiff](https://alextardif.com/eden.html)
 * [Learning DX12, detail lessons](https://www.3dgep.com/learning-directx-12-1/)
+* [Free Art](https://opengameart.org/content/lasers-and-beams)
 ***
 ## Notes to myself:
 
