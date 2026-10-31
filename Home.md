@@ -23,6 +23,8 @@ https://www.youtube.com/watch?v=MLV4IVc4SwI
 * [Learning DX12, detail lessons](https://www.3dgep.com/learning-directx-12-1/)
 * [Free Art](https://opengameart.org/content/lasers-and-beams)
 * [ImGui Styles](https://github.com/ocornut/imgui/issues/707)
+
+* [Raymond Chen tuple tricks](https://devblogs.microsoft.com/oldnewthing/20200622-00/?p=103900/)
 ***
 ## Notes to myself:
 
