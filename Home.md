@@ -23,8 +23,8 @@ https://www.youtube.com/watch?v=MLV4IVc4SwI
 * [Learning DX12, detail lessons](https://www.3dgep.com/learning-directx-12-1/)
 * [Free Art](https://opengameart.org/content/lasers-and-beams)
 * [ImGui Styles](https://github.com/ocornut/imgui/issues/707)
-
 * [Raymond Chen tuple tricks](https://devblogs.microsoft.com/oldnewthing/20200622-00/?p=103900/)
+* [Regex Builder](https://regex-generator.olafneumann.org/?sampleText=2020-03-12T13%3A34%3A56.123Z%20INFO%20%20%5Borg.example.Class%5D%3A%20This%20is%20a%20%23simple%20%23logline%20containing%20a%20%27value%27.&flags=i)
 ***
 ## Notes to myself:
 
